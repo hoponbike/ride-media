@@ -1,0 +1,15 @@
+Wyobraź sobie taką scenę: środek wyjazdu, łańcuch nadaje się już tylko do wymiany, a Ty stoisz w małym sklepie i próbujesz na migi wytłumaczyć, czego potrzebujesz. Sprzedawca pyta o rozmiar. I co teraz? 😅
+
+Odpowiedź masz zwykle na samym łańcuchu, wybitą na blaszce. Najczęściej to 520, 525 albo 530. Brzmi jak numer katalogowy, a to po prostu wymiary w ósmych częściach cala. Piątka to odstęp między sworzniami, 5/8 cala. Dwie kolejne cyfry to szerokość w środku: 6,35 mm w 520, 7,94 mm w 525 i 9,53 mm w 530.
+
+Odstęp we wszystkich trzech jest identyczny, dlatego z boku wyglądają prawie tak samo. Różnica wychodzi dopiero przy zakładaniu. Za wąski nie wejdzie na zęby, za szeroki będzie latał na boki. Do tego łańcuch i zębatki zużywają się razem, więc najlepiej wymieniać od razu komplet.
+
+Ciekawostka: większy numer nie musi oznaczać mocniejszego łańcucha. W katalogu D.I.D model 520 VX3 ma wytrzymałość ok. 36,5 kN, a standardowy 530 ok. 30,8 kN. Liczy się też klasa, nie sam rozmiar. Ja jeżdżę na D.I.D 525 ZVM-X2, a dla niego producent podaje ok. 46,3 kN. Na jednym robię zazwyczaj ok. 30 000 km.
+
+Przed dłuższą trasą warto mieć w telefonie trzy rzeczy: rozmiar, liczbę ogniw i liczbę zębów. Dla BMW F850 GS Adventure to 525, 122 ogniwa i 17/44. Instrukcja podaje też granicę zużycia: 10 nitów na napiętym łańcuchu może mieć najwyżej 144 mm, licząc od środka pierwszego do środka ostatniego. Fabrycznie nowy ma w tym miejscu ok. 143 mm, więc cała różnica to mniej więcej milimetr.
+
+Zdarzyło się Wam wymieniać łańcuch w trasie? Gdzie to było i jak poszło szukanie części? 👇
+
+Więcej moto podróży na Instagramie: @hoponbike
+✏️ Animacja AI
+#motopodróże
