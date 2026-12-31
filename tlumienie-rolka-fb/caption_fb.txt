@@ -1,0 +1,17 @@
+Mój GS ma Dynamic ESA, więc śrubokręt do zawieszenia może zostać w torbie. Ale ten sam model bez ESA ma z tyłu małą śrubę, która robi podobną robotę.
+
+Chodzi o tłumienie. Po dziurze sprężyna wypycha koło z powrotem, a tłumienie ten powrót hamuje. Na gładkim asfalcie to pomaga, bo motocykl nie buja. Na szutrze dziura goni dziurę i przy zbyt mocnym tłumieniu tył nie zdąży wrócić przed następną. Jedziesz wtedy na coraz krótszym zawieszeniu i czujesz każdy kamień.
+
+Z ESA sprawa jest prosta. Krótkie naciśnięcie przycisku przełącza tłumienie między Road i Dynamic, nawet w czasie jazdy. Trzecie ustawienie, Enduro, działa tylko w terenowych trybach jazdy i wtedy włącza się samo.
+
+Bez ESA zostaje śruba i tu łatwo o pomyłkę. Liczy się od końca: najpierw w prawo do oporu, a potem w lewo. Zero to najtwardziej, a półtora obrotu jest bardziej miękkie niż pół. Instrukcja F850 GS Adventure mówi, że nierówna nawierzchnia wymaga miększego tłumienia, ale liczby na szuter nie podaje. Najlepiej więc małymi krokami, po ćwierć obrotu, i porównać na tym samym odcinku.
+
+O jednym łatwo zapomnieć po całym dniu w terenie: przed asfaltem ustawienie wraca. Tryby ENDURO zmieniają też działanie ABS i kontroli trakcji, a BMW ostrzega, żeby nie jeździć w nich po zwykłej drodze.
+
+Ciekawostka: przedni widelec w tym modelu nie ma seryjnie żadnej regulacji, więc wszystko dzieje się z tyłu.
+
+A jak jest u Was: przycisk, śruba czy fabryczne ustawienie przez cały rok? 👇
+
+Więcej moto podróży na Instagramie: @hoponbike
+✏️ Animacja AI
+#motopodróże
