@@ -6,7 +6,7 @@ Kto ma więcej czasu, niech odbije ze śladu w dwa miejsca, oba ok. 4 km dalej. 
 
 Jedna uwaga praktyczna. Do lasu wjeżdżamy tylko drogą publiczną albo leśną oznakowaną jako dopuszczona do ruchu. Dlatego z pliku GPX wyciąłem odcinki leśne poza asfaltem.
 
-Ślad GPX (za darmo): https://gist.github.com/hoponbike/4494554f08da4df053705af6e350a321
+Ślad GPX (za darmo): https://hoponbike.github.io/gpx/ponidzie/
 
 Jaką trasę w swojej okolicy pokazalibyście komuś, kto przyjeżdża na jeden dzień? 👇
 
