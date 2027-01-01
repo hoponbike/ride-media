@@ -1,0 +1,6 @@
+{
+ "slajd_01.jpg": [{"username": "motomorti", "x": 0.62, "y": 0.75}, {"username": "hubert_szymonek", "x": 0.17, "y": 0.75}],
+ "slajd_03.jpg": [{"username": "motomorti", "x": 0.5, "y": 0.7}, {"username": "hubert_szymonek", "x": 0.2, "y": 0.62}],
+ "slajd_05.jpg": [{"username": "mariuszbryja", "x": 0.37, "y": 0.72}],
+ "slajd_06.jpg": [{"username": "motomorti", "x": 0.35, "y": 0.6}, {"username": "hubert_szymonek", "x": 0.8, "y": 0.6}]
+}
